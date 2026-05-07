@@ -1,0 +1,16 @@
+[project]
+name = "company-background-checker"
+version = "0.1.0"
+description = "Company Background Checker: app that generate a report arounda given company"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chainlit>=2.11.1",
+    "chatterbot>=1.2.13",
+    "langchain>=1.2.17",
+    "langchain-ollama>=1.1.0",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.1.10",
+    "langsmith>=0.8.2",
+    "newsapi-python>=0.2.7",
+]
